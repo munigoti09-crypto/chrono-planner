@@ -32,7 +32,7 @@ export function useTasks() {
   const addTask = async ({ title, desc, date, time, email }) => {
     try {
       // Connect to the Node.js backend
-      const response = await fetch('https://backend-7cgl.onrender.com/api/schedule', {
+      const response = await fetch('https://backend-4s3p.onrender.com', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
